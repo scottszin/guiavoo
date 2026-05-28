@@ -1,0 +1,11 @@
+/* Estilos globais base - o Tailwind é carregado via CDN no index.html */
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #FF5E00;
+  color: white;
+}
